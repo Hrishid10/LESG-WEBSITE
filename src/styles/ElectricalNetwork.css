@@ -1,0 +1,385 @@
+@import url("https://fonts.googleapis.com/css2?family=Khand:wght@300;400;500;600;700&display=swap");
+
+.network-page {
+  min-height: 100vh;
+
+  padding: 180px 60px 100px;
+
+  background: #081120;
+
+  font-family: "Khand", sans-serif;
+}
+
+.network-hero {
+  max-width: 900px;
+
+  margin: auto;
+
+  text-align: center;
+}
+
+.network-tag {
+  display: inline-block;
+
+  padding: 8px 18px;
+
+  border-radius: 40px;
+
+  background: rgba(34, 211, 238, 0.12);
+
+  border: 1px solid rgba(34, 211, 238, 0.35);
+
+  color: #22d3ee;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 24px;
+}
+
+.network-hero h1 {
+  font-size: 72px;
+
+  line-height: 1;
+
+  color: white;
+
+  margin-bottom: 24px;
+
+  text-transform: uppercase;
+}
+
+.network-hero p {
+  font-size: 24px;
+
+  line-height: 1.7;
+
+  color: #94a3b8;
+}
+
+/* Network Cards */
+
+.network-container {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+
+  margin-top: 80px;
+}
+
+/* Card */
+
+.network-card {
+  position: relative;
+
+  padding: 26px;
+
+  border-radius: 26px;
+
+  background: rgba(15, 23, 42, 0.72);
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  overflow: hidden;
+
+  transition: 0.4s ease;
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.network-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.35),
+    0 0 18px rgba(34, 211, 238, 0.2);
+
+  border: 1px solid rgba(34, 211, 238, 0.18);
+}
+
+/* Top */
+
+.network-card-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 28px;
+}
+
+/* Category */
+
+.business-category {
+  padding: 8px 16px;
+
+  border-radius: 30px;
+
+  background: rgba(34, 211, 238, 0.12);
+
+  border: 1px solid rgba(34, 211, 238, 0.35);
+
+  color: #22d3ee;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+/* Location */
+
+.business-location {
+  color: #cbd5e1;
+
+  font-size: 15px;
+}
+
+/* Title */
+
+.network-card h3 {
+  font-size: 24px;
+
+  line-height: 1.1;
+
+  color: white;
+
+  margin-bottom: 20px;
+
+  text-transform: uppercase;
+}
+
+/* Description */
+
+.network-card p {
+  font-size: 15px;
+
+  line-height: 1.7;
+
+  color: #94a3b8;
+
+  margin-bottom: 30px;
+
+  flex-grow: 1;
+}
+
+/* Info */
+
+.business-info {
+  display: flex;
+
+  gap: 24px;
+
+  margin-bottom: 30px;
+}
+
+.business-info span {
+  color: white;
+
+  font-size: 14px;
+}
+
+.business-info h4 {
+  color: white;
+
+  font-size: 24px;
+
+  margin-top: 8px;
+}
+
+/* Button */
+
+.view-profile-btn {
+  height: 48px;
+
+  letter-spacing: 0.1px;
+
+  padding: 0 24px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #22d3ee;
+
+  color: #081120;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  font-family: "Khand", sans-serif;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.view-profile-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(34, 211, 238, 0.28);
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .network-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .network-page {
+    padding: 160px 20px 80px;
+  }
+
+  .network-hero h1 {
+    font-size: 42px;
+  }
+
+  .network-hero p {
+    font-size: 18px;
+  }
+
+  .network-card {
+    padding: 28px;
+
+    display: flex;
+
+    flex-direction: column;
+  }
+
+  .network-card h3 {
+    font-size: 28px;
+  }
+}
+
+/* Company Logo */
+
+.company-logo {
+  width: 72px;
+
+  height: 72px;
+
+  object-fit: contain;
+
+  padding: 10px;
+
+  border-radius: 18px;
+
+  margin-bottom: 24px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.view-profile-btn {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  height: 48px;
+
+  padding: 0 24px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #22d3ee;
+
+  color: #081120;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  font-family: "Khand", sans-serif;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.view-profile-btn:hover {
+  transform: translateY(-2px);
+
+  text-decoration: underline;
+
+  box-shadow: 0 10px 25px rgba(34, 211, 238, 0.28);
+}
+
+/* Buttons Row */
+
+.network-buttons {
+  display: flex;
+
+  gap: 14px;
+
+  margin-top: auto;
+}
+
+/* Contact Button */
+
+.contact-company-btn {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  flex: 1;
+
+  height: 48px;
+
+  border-radius: 12px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  background: rgba(255, 255, 255, 0.04);
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.contact-company-btn:hover {
+  transform: translateY(-2px);
+
+  text-decoration: underline;
+
+  border-color: rgba(34, 211, 238, 0.3);
+
+  box-shadow: 0 10px 25px rgba(34, 211, 238, 0.15);
+}
+
+/* Equal Width */
+
+.view-profile-btn {
+  flex: 1;
+}

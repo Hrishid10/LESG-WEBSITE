@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Khand:wght@300;400;500;600;700&display=swap');
+
+.sponsor-details {
+  min-height: 80vh;
+
+  padding: 80px 20px;
+
+  background: #081120;
+}
+
+.sponsor-container {
+  max-width: 900px;
+
+  margin: auto;
+
+  background: white;
+
+  padding: 50px;
+
+  border-radius: 16px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+  text-align: center;
+}
+
+/* Logo */
+
+.details-logo {
+  width: 180px;
+
+  object-fit: contain;
+
+  margin-bottom: 30px;
+}
+
+/* Title */
+
+.sponsor-container h1 {
+  font-size: 42px;
+
+  color: #111827;
+
+  margin-bottom: 25px;
+}
+
+/* Description */
+
+.sponsor-container p {
+  color: #64748B;
+
+  line-height: 1.8;
+
+  font-size: 18px;
+
+  text-align: left;
+
+  margin-top: 1px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .sponsor-container {
+    padding: 30px 20px;
+  }
+
+  .sponsor-container h1 {
+    font-size: 30px;
+  }
+
+}
+
+/* Company Meta */
+
+.company-meta {
+  margin-top: 35px;
+
+  text-align: left;
+}
+
+.company-meta p {
+  font-size: 18px;
+
+  color: #000000;
+
+  margin-bottom: 1px;
+}
+
+/* About */
+
+.company-about {
+  margin-top: 45px;
+
+  text-align: left;
+}
+
+.company-about h3 {
+  font-size: 30px;
+
+  color: #111827;
+
+  margin-bottom: 20px;
+
+  text-transform: uppercase;
+}
+
+.company-about p {
+  font-size: 18px;
+
+  line-height: 1.9;
+
+  color: #64748B;
+}

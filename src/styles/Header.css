@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=Khand:wght@300;400;500;600;700&display=swap");
+
+.header {
+  position: fixed;
+
+  top: 20px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: calc(100% - 80px);
+
+  max-width: 1400px;
+
+  padding: 5px 28px;
+
+  background: rgba(8, 17, 32, 0.55);
+
+  backdrop-filter: blur(16px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 22px;
+
+  z-index: 1000;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.28);
+
+  transition: all 0.35s ease;
+}
+
+.header:hover {
+  background: rgba(15, 23, 42, 0.78);
+
+  border: 1px solid rgba(13, 180, 206, 0.769);
+
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.35),
+    0 0 25px rgba(34, 211, 238, 0.12);
+
+  transform: translateX(-50%) translateY(-2px);
+}
+
+/* Branding */
+
+.branding {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  text-decoration: none;
+}
+
+/* Logo */
+
+.logo {
+  width: 54px;
+  height: 54px;
+
+  border-radius: 50%;
+
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Logo Image */
+
+.logo-image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+/* Text */
+
+.brand-text h2 {
+  color: gold;
+
+  font-size: 28px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  margin: 0;
+
+  text-transform: uppercase;
+
+  font-family: "Khand", sans-serif;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .header {
+    width: calc(100% - 24px);
+
+    top: 12px;
+
+    padding: 14px 18px;
+  }
+
+  .logo {
+    width: 52px;
+    height: 52px;
+  }
+
+  .brand-text h2 {
+    font-size: 22px;
+  }
+}
+
+/* Hanging Wire */
+
+.header-light-wire {
+  position: absolute;
+
+  left: 50%;
+
+  top: 100%;
+
+  transform: translateX(-50%);
+
+  width: 2px;
+
+  height: 28px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.45),
+    rgba(255, 255, 255, 0.08)
+  );
+
+  z-index: 999;
+}
+
+/* LED Light */
+
+.header-light {
+  position: absolute;
+
+  left: 50%;
+
+  top: calc(100% + 28px);
+
+  transform: translateX(-50%);
+
+  width: 18px;
+
+  height: 18px;
+
+  border-radius: 50%;
+
+  background: #ffd54a;
+
+  box-shadow:
+    0 0 12px rgba(255, 213, 74, 0.95),
+    0 0 30px rgba(255, 213, 74, 0.65),
+    0 0 60px rgba(255, 213, 74, 0.35);
+
+  z-index: 1000;
+}
+
+/* Light Beam */
+
+.header-light-glow {
+  position: absolute;
+
+  left: 50%;
+
+  top: calc(100% + 42px);
+
+  transform: translateX(-50%);
+
+  width: 280px;
+
+  height: 180px;
+
+  background: radial-gradient(
+    ellipse at top,
+    rgba(255, 213, 74, 0.22),
+    rgba(255, 213, 74, 0.08),
+    transparent 70%
+  );
+
+  pointer-events: none;
+
+  z-index: 998;
+}
